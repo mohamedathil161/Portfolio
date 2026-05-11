@@ -164,7 +164,7 @@ function App() {
         </p>
         <div className="flex justify-center gap-6 items-center">
           {/* Email: mailto link opens default email app */}
-          <a href="mailto:your-mohamedathilmohamedathil61@gmail.com" className="text-blue-400 hover:underline transition">
+          <a href="mailto:mohamedathilmohamedathil61@gmail.com" className="text-blue-400 hover:underline transition">
             Email
           </a>
           
@@ -180,7 +180,7 @@ function App() {
           
           {/* GitHub: Fixed structure */}
           <a 
-            href="github.com/mohamedathil161" 
+            href="https://github.com/mohamedathil161" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="text-slate-400 hover:text-white transition"
