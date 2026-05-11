@@ -21,10 +21,17 @@ function App() {
           <li><a href="#projects" className="hover:text-blue-400 transition">Projects</a></li>
           <li><a href="#about" className="hover:text-blue-400 transition">Skills</a></li>
           <li><a href="#contact" className="hover:text-blue-400 transition">Contact</a></li>
-          <li className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition cursor-pointer">
-            Resume
-          </li>
-        </ul>
+          <li>
+  <a
+    href="/resume.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition"
+  >
+    Resume
+  </a>
+</li>
+</ul>
       </nav>
 
       {/* Hero Section */}
@@ -157,13 +164,13 @@ function App() {
         </p>
         <div className="flex justify-center gap-6 items-center">
           {/* Email: mailto link opens default email app */}
-          <a href="mailto:your-email@example.com" className="text-blue-400 hover:underline transition">
+          <a href="mailto:your-mohamedathilmohamedathil61@gmail.com" className="text-blue-400 hover:underline transition">
             Email
           </a>
           
           {/* LinkedIn: target="_blank" opens in new tab */}
           <a 
-            href="https://www.linkedin.com/in/mohamedathil" 
+            href="https://www.linkedin.com/in/mohamed-athil-m-612696248/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BS73qHzbuRferzsAR2IGzBw%3D%3D" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="text-slate-400 hover:text-white transition"
@@ -173,7 +180,7 @@ function App() {
           
           {/* GitHub: Fixed structure */}
           <a 
-            href="https://github.com/mohamedathil" 
+            href="github.com/mohamedathil161" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="text-slate-400 hover:text-white transition"
